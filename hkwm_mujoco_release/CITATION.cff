@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "hkwm-mujoco: Helen Keller World Model — MuJoCo 4.1.0 Continual Embodied Control & Swept-Volume Rehearsal Benchmark"
+message: "If you use this benchmark or code in your research, please cite it as below."
+type: software
+authors:
+  - family-names: Li
+    given-names: Xin
+    affiliation: "University at Albany, SUNY"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-26"
+keywords:
+  - robotics
+  - mujoco
+  - world-models
+  - continual-learning
+  - embodied-ai
+  - body-schema

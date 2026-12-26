@@ -1,0 +1,282 @@
+{
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "total_wall_s": 73.39344049995998,
+  "discovery": {
+    "tool_acc_pct": [
+      100.0,
+      100.0,
+      100.0
+    ],
+    "passage_acc_pct": [
+      100.0,
+      100.0,
+      100.0
+    ],
+    "contact_sign_acc_pct": [
+      100.0,
+      100.0,
+      100.0
+    ],
+    "total_probes": [
+      4.0,
+      4.0,
+      4.0
+    ]
+  },
+  "phases": {
+    "P1_Nominal_3Step": {
+      "Direct-G0": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Doorway-Only": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Tool-Only": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "HKWM-Autonomous": [
+        81.33333333333333,
+        74.66666666666666,
+        88.0
+      ],
+      "rebabble_probes": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "P2_Compound_OOD_Shift": {
+      "Direct-G0": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Doorway-Only": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Tool-Only": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "HKWM-Autonomous": [
+        18.666666666666668,
+        12.0,
+        24.000000000000004
+      ],
+      "rebabble_probes": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "P3_Revisit_Right": {
+      "Direct-G0": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Doorway-Only": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Tool-Only": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "HKWM-Autonomous": [
+        58.666666666666664,
+        52.0,
+        66.66666666666666
+      ],
+      "rebabble_probes": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "per_seed": {
+    "0": {
+      "discovery": {
+        "total_probes": 4.0,
+        "found_tool": 1.0,
+        "found_passage": 1.0,
+        "contact_sign": 1.0,
+        "n_blobs_detected": 3.0,
+        "n_passages_detected": 1.0
+      },
+      "phases": {
+        "P1_Nominal_3Step": {
+          "Direct-G0": 0.0,
+          "Doorway-Only": 0.0,
+          "Tool-Only": 0.0,
+          "HKWM-Autonomous": 73.33333333333333,
+          "rebabble_probes": 0
+        },
+        "P2_Compound_OOD_Shift": {
+          "Direct-G0": 0.0,
+          "Doorway-Only": 0.0,
+          "Tool-Only": 0.0,
+          "HKWM-Autonomous": 20.0,
+          "rebabble_probes": 1
+        },
+        "P3_Revisit_Right": {
+          "Direct-G0": 0.0,
+          "Doorway-Only": 0.0,
+          "Tool-Only": 0.0,
+          "HKWM-Autonomous": 60.0,
+          "rebabble_probes": 0
+        }
+      }
+    },
+    "1": {
+      "discovery": {
+        "total_probes": 4.0,
+        "found_tool": 1.0,
+        "found_passage": 1.0,
+        "contact_sign": 1.0,
+        "n_blobs_detected": 3.0,
+        "n_passages_detected": 1.0
+      },
+      "phases": {
+        "P1_Nominal_3Step": {
+          "Direct-G0": 0.0,
+          "Doorway-Only": 0.0,
+          "Tool-Only": 0.0,
+          "HKWM-Autonomous": 73.33333333333333,
+          "rebabble_probes": 0
+        },
+        "P2_Compound_OOD_Shift": {
+          "Direct-G0": 0.0,
+          "Doorway-Only": 0.0,
+          "Tool-Only": 0.0,
+          "HKWM-Autonomous": 20.0,
+          "rebabble_probes": 1
+        },
+        "P3_Revisit_Right": {
+          "Direct-G0": 0.0,
+          "Doorway-Only": 0.0,
+          "Tool-Only": 0.0,
+          "HKWM-Autonomous": 73.33333333333333,
+          "rebabble_probes": 0
+        }
+      }
+    },
+    "2": {
+      "discovery": {
+        "total_probes": 4.0,
+        "found_tool": 1.0,
+        "found_passage": 1.0,
+        "contact_sign": 1.0,
+        "n_blobs_detected": 3.0,
+        "n_passages_detected": 1.0
+      },
+      "phases": {
+        "P1_Nominal_3Step": {
+          "Direct-G0": 0.0,
+          "Doorway-Only": 0.0,
+          "Tool-Only": 0.0,
+          "HKWM-Autonomous": 86.66666666666667,
+          "rebabble_probes": 0
+        },
+        "P2_Compound_OOD_Shift": {
+          "Direct-G0": 0.0,
+          "Doorway-Only": 0.0,
+          "Tool-Only": 0.0,
+          "HKWM-Autonomous": 26.666666666666668,
+          "rebabble_probes": 1
+        },
+        "P3_Revisit_Right": {
+          "Direct-G0": 0.0,
+          "Doorway-Only": 0.0,
+          "Tool-Only": 0.0,
+          "HKWM-Autonomous": 53.333333333333336,
+          "rebabble_probes": 0
+        }
+      }
+    },
+    "3": {
+      "discovery": {
+        "total_probes": 4.0,
+        "found_tool": 1.0,
+        "found_passage": 1.0,
+        "contact_sign": 1.0,
+        "n_blobs_detected": 3.0,
+        "n_passages_detected": 1.0
+      },
+      "phases": {
+        "P1_Nominal_3Step": {
+          "Direct-G0": 0.0,
+          "Doorway-Only": 0.0,
+          "Tool-Only": 0.0,
+          "HKWM-Autonomous": 93.33333333333333,
+          "rebabble_probes": 0
+        },
+        "P2_Compound_OOD_Shift": {
+          "Direct-G0": 0.0,
+          "Doorway-Only": 0.0,
+          "Tool-Only": 0.0,
+          "HKWM-Autonomous": 6.666666666666667,
+          "rebabble_probes": 1
+        },
+        "P3_Revisit_Right": {
+          "Direct-G0": 0.0,
+          "Doorway-Only": 0.0,
+          "Tool-Only": 0.0,
+          "HKWM-Autonomous": 46.666666666666664,
+          "rebabble_probes": 0
+        }
+      }
+    },
+    "4": {
+      "discovery": {
+        "total_probes": 4.0,
+        "found_tool": 1.0,
+        "found_passage": 1.0,
+        "contact_sign": 1.0,
+        "n_blobs_detected": 3.0,
+        "n_passages_detected": 1.0
+      },
+      "phases": {
+        "P1_Nominal_3Step": {
+          "Direct-G0": 0.0,
+          "Doorway-Only": 0.0,
+          "Tool-Only": 0.0,
+          "HKWM-Autonomous": 80.0,
+          "rebabble_probes": 0
+        },
+        "P2_Compound_OOD_Shift": {
+          "Direct-G0": 0.0,
+          "Doorway-Only": 0.0,
+          "Tool-Only": 0.0,
+          "HKWM-Autonomous": 20.0,
+          "rebabble_probes": 1
+        },
+        "P3_Revisit_Right": {
+          "Direct-G0": 0.0,
+          "Doorway-Only": 0.0,
+          "Tool-Only": 0.0,
+          "HKWM-Autonomous": 60.0,
+          "rebabble_probes": 0
+        }
+      }
+    }
+  }
+}

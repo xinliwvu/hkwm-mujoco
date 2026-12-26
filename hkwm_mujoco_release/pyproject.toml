@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hkwm-mujoco"
+version = "1.0.0"
+description = "Helen Keller World Model (HKWM): MuJoCo 4.1.0 benchmark for zero-expert 3D tool discovery, online body-schema calibration, continual regime shifts, and sub-millisecond swept-volume rehearsal."
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [{ name = "Xin Li", email = "xli48@albany.edu" }]
+requires-python = ">=3.10"
+dependencies = [
+    "mujoco>=4.1.0",
+    "numpy>=1.24.0",
+    "matplotlib>=3.7.0",
+]
+
+[project.optional-dependencies]
+video = ["imageio>=2.34.0", "imageio-ffmpeg>=0.5.0", "pillow>=10.0.0"]
+dev = ["pytest>=7.0"]
+
+[project.scripts]
+hkwm-bench = "hkwm_mujoco.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["hkwm_mujoco*"]

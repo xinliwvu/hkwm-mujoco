@@ -1,0 +1,764 @@
+{
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "total_wall_s": 317.56334200000856,
+  "scenarios": {
+    "P1_Nominal_3Step": {
+      "HKWM-Reactive": {
+        "sr_pct": [
+          90.66666666666666,
+          88.0,
+          93.33333333333333
+        ],
+        "bump_pct": [
+          16.0,
+          10.666666666666668,
+          22.666666666666664
+        ],
+        "fragile_hit_pct": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "plan_ms": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "HKWM-Rehearsal (Abs f_theta)": {
+        "sr_pct": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "bump_pct": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "fragile_hit_pct": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "plan_ms": [
+          32.232521333110824,
+          30.616413328486182,
+          34.48518400856604
+        ]
+      },
+      "HKWM-Rehearsal (Rel f_theta)": {
+        "sr_pct": [
+          92.0,
+          78.66666666666666,
+          100.0
+        ],
+        "bump_pct": [
+          13.333333333333332,
+          0.0,
+          31.999999999999993
+        ],
+        "fragile_hit_pct": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "plan_ms": [
+          33.18076667220642,
+          31.316533337036766,
+          36.16498533636332
+        ]
+      },
+      "HKWM-Geometric-Twin": {
+        "sr_pct": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "bump_pct": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "fragile_hit_pct": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "plan_ms": [
+          0.6162346651156743,
+          0.5029186621929208,
+          0.7203933363780379
+        ]
+      }
+    },
+    "P2_Compound_OOD_Shift": {
+      "HKWM-Reactive": {
+        "sr_pct": [
+          14.666666666666666,
+          8.0,
+          21.333333333333336
+        ],
+        "bump_pct": [
+          93.33333333333333,
+          86.66666666666666,
+          98.66666666666666
+        ],
+        "fragile_hit_pct": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "plan_ms": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "HKWM-Rehearsal (Abs f_theta)": {
+        "sr_pct": [
+          6.666666666666667,
+          6.666666666666667,
+          6.666666666666667
+        ],
+        "bump_pct": [
+          98.66666666666666,
+          95.99999999999999,
+          100.0
+        ],
+        "fragile_hit_pct": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "plan_ms": [
+          32.22307599925746,
+          30.590991986294586,
+          33.902207990176976
+        ]
+      },
+      "HKWM-Rehearsal (Rel f_theta)": {
+        "sr_pct": [
+          8.0,
+          1.3333333333333335,
+          14.666666666666668
+        ],
+        "bump_pct": [
+          94.66666666666666,
+          90.66666666666666,
+          98.66666666666666
+        ],
+        "fragile_hit_pct": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "plan_ms": [
+          34.335088004979,
+          32.67319599787395,
+          36.879264379308246
+        ]
+      },
+      "HKWM-Geometric-Twin": {
+        "sr_pct": [
+          98.66666666666666,
+          95.99999999999999,
+          100.0
+        ],
+        "bump_pct": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "fragile_hit_pct": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "plan_ms": [
+          0.883797334196667,
+          0.7255980675108731,
+          1.10251333254079
+        ]
+      }
+    },
+    "P3_Novel_Fragile_Obstacle": {
+      "HKWM-Reactive": {
+        "sr_pct": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "bump_pct": [
+          8.0,
+          1.3333333333333335,
+          17.333333333333336
+        ],
+        "fragile_hit_pct": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "plan_ms": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "HKWM-Rehearsal (Abs f_theta)": {
+        "sr_pct": [
+          49.333333333333336,
+          16.0,
+          82.66666666666667
+        ],
+        "bump_pct": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "fragile_hit_pct": [
+          50.66666666666667,
+          17.333333333333336,
+          84.0
+        ],
+        "plan_ms": [
+          98.05639733249942,
+          91.16019066423178,
+          103.99496666310976
+        ]
+      },
+      "HKWM-Rehearsal (Rel f_theta)": {
+        "sr_pct": [
+          46.666666666666664,
+          13.333333333333332,
+          80.0
+        ],
+        "bump_pct": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "fragile_hit_pct": [
+          53.33333333333333,
+          20.0,
+          86.66666666666666
+        ],
+        "plan_ms": [
+          103.87427066763243,
+          98.37667600251736,
+          110.04948933143169
+        ]
+      },
+      "HKWM-Geometric-Twin": {
+        "sr_pct": [
+          74.66666666666666,
+          67.99999999999999,
+          83.99999999999999
+        ],
+        "bump_pct": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "fragile_hit_pct": [
+          25.333333333333332,
+          16.0,
+          32.0
+        ],
+        "plan_ms": [
+          1.7887413346519074,
+          1.4224586682394145,
+          2.0685393358968813
+        ]
+      }
+    }
+  },
+  "per_seed": {
+    "0": {
+      "bab_train_s": 19.916593099944293,
+      "rel_fit_acc": 1.0,
+      "scenarios": {
+        "P1_Nominal_3Step": {
+          "HKWM-Reactive": {
+            "sr_pct": 86.66666666666667,
+            "ep1_sr_pct": 100.0,
+            "bump_pct": 13.333333333333334,
+            "fragile_hit_pct": 0.0,
+            "plan_ms": 0.0
+          },
+          "HKWM-Rehearsal (Abs f_theta)": {
+            "sr_pct": 100.0,
+            "ep1_sr_pct": 100.0,
+            "bump_pct": 0.0,
+            "fragile_hit_pct": 0.0,
+            "plan_ms": 31.749946662845712
+          },
+          "HKWM-Rehearsal (Rel f_theta)": {
+            "sr_pct": 93.33333333333333,
+            "ep1_sr_pct": 100.0,
+            "bump_pct": 20.0,
+            "fragile_hit_pct": 0.0,
+            "plan_ms": 31.76473332569003
+          },
+          "HKWM-Geometric-Twin": {
+            "sr_pct": 100.0,
+            "ep1_sr_pct": 100.0,
+            "bump_pct": 0.0,
+            "fragile_hit_pct": 0.0,
+            "plan_ms": 0.5873333274697264
+          }
+        },
+        "P2_Compound_OOD_Shift": {
+          "HKWM-Reactive": {
+            "sr_pct": 20.0,
+            "ep1_sr_pct": 0.0,
+            "bump_pct": 93.33333333333333,
+            "fragile_hit_pct": 0.0,
+            "plan_ms": 0.0
+          },
+          "HKWM-Rehearsal (Abs f_theta)": {
+            "sr_pct": 6.666666666666667,
+            "ep1_sr_pct": 0.0,
+            "bump_pct": 93.33333333333333,
+            "fragile_hit_pct": 0.0,
+            "plan_ms": 29.289213311858475
+          },
+          "HKWM-Rehearsal (Rel f_theta)": {
+            "sr_pct": 6.666666666666667,
+            "ep1_sr_pct": 0.0,
+            "bump_pct": 93.33333333333333,
+            "fragile_hit_pct": 0.0,
+            "plan_ms": 33.836280019022524
+          },
+          "HKWM-Geometric-Twin": {
+            "sr_pct": 100.0,
+            "ep1_sr_pct": 100.0,
+            "bump_pct": 0.0,
+            "fragile_hit_pct": 0.0,
+            "plan_ms": 0.7327666661391655
+          }
+        },
+        "P3_Novel_Fragile_Obstacle": {
+          "HKWM-Reactive": {
+            "sr_pct": 0.0,
+            "ep1_sr_pct": 0.0,
+            "bump_pct": 0.0,
+            "fragile_hit_pct": 100.0,
+            "plan_ms": 0.0
+          },
+          "HKWM-Rehearsal (Abs f_theta)": {
+            "sr_pct": 80.0,
+            "ep1_sr_pct": 0.0,
+            "bump_pct": 0.0,
+            "fragile_hit_pct": 20.0,
+            "plan_ms": 101.23015999949227
+          },
+          "HKWM-Rehearsal (Rel f_theta)": {
+            "sr_pct": 0.0,
+            "ep1_sr_pct": 0.0,
+            "bump_pct": 0.0,
+            "fragile_hit_pct": 100.0,
+            "plan_ms": 103.32776668171088
+          },
+          "HKWM-Geometric-Twin": {
+            "sr_pct": 73.33333333333333,
+            "ep1_sr_pct": 0.0,
+            "bump_pct": 0.0,
+            "fragile_hit_pct": 26.666666666666668,
+            "plan_ms": 1.7600933322682977
+          }
+        }
+      }
+    },
+    "1": {
+      "bab_train_s": 11.112739500007592,
+      "rel_fit_acc": 0.9624999761581421,
+      "scenarios": {
+        "P1_Nominal_3Step": {
+          "HKWM-Reactive": {
+            "sr_pct": 93.33333333333333,
+            "ep1_sr_pct": 100.0,
+            "bump_pct": 6.666666666666667,
+            "fragile_hit_pct": 0.0,
+            "plan_ms": 0.0
+          },
+          "HKWM-Rehearsal (Abs f_theta)": {
+            "sr_pct": 100.0,
+            "ep1_sr_pct": 100.0,
+            "bump_pct": 0.0,
+            "fragile_hit_pct": 0.0,
+            "plan_ms": 29.78269998760273
+          },
+          "HKWM-Rehearsal (Rel f_theta)": {
+            "sr_pct": 100.0,
+            "ep1_sr_pct": 100.0,
+            "bump_pct": 0.0,
+            "fragile_hit_pct": 0.0,
+            "plan_ms": 31.19279333235075
+          },
+          "HKWM-Geometric-Twin": {
+            "sr_pct": 100.0,
+            "ep1_sr_pct": 100.0,
+            "bump_pct": 0.0,
+            "fragile_hit_pct": 0.0,
+            "plan_ms": 0.39659999310970306
+          }
+        },
+        "P2_Compound_OOD_Shift": {
+          "HKWM-Reactive": {
+            "sr_pct": 26.666666666666668,
+            "ep1_sr_pct": 0.0,
+            "bump_pct": 80.0,
+            "fragile_hit_pct": 0.0,
+            "plan_ms": 0.0
+          },
+          "HKWM-Rehearsal (Abs f_theta)": {
+            "sr_pct": 6.666666666666667,
+            "ep1_sr_pct": 0.0,
+            "bump_pct": 100.0,
+            "fragile_hit_pct": 0.0,
+            "plan_ms": 32.24749998189509
+          },
+          "HKWM-Rehearsal (Rel f_theta)": {
+            "sr_pct": 20.0,
+            "ep1_sr_pct": 0.0,
+            "bump_pct": 86.66666666666667,
+            "fragile_hit_pct": 0.0,
+            "plan_ms": 33.23589999539157
+          },
+          "HKWM-Geometric-Twin": {
+            "sr_pct": 100.0,
+            "ep1_sr_pct": 100.0,
+            "bump_pct": 0.0,
+            "fragile_hit_pct": 0.0,
+            "plan_ms": 0.9169400048752626
+          }
+        },
+        "P3_Novel_Fragile_Obstacle": {
+          "HKWM-Reactive": {
+            "sr_pct": 0.0,
+            "ep1_sr_pct": 0.0,
+            "bump_pct": 6.666666666666667,
+            "fragile_hit_pct": 100.0,
+            "plan_ms": 0.0
+          },
+          "HKWM-Rehearsal (Abs f_theta)": {
+            "sr_pct": 0.0,
+            "ep1_sr_pct": 0.0,
+            "bump_pct": 0.0,
+            "fragile_hit_pct": 100.0,
+            "plan_ms": 108.77187999431044
+          },
+          "HKWM-Rehearsal (Rel f_theta)": {
+            "sr_pct": 66.66666666666666,
+            "ep1_sr_pct": 100.0,
+            "bump_pct": 0.0,
+            "fragile_hit_pct": 33.33333333333333,
+            "plan_ms": 115.04989331588149
+          },
+          "HKWM-Geometric-Twin": {
+            "sr_pct": 73.33333333333333,
+            "ep1_sr_pct": 100.0,
+            "bump_pct": 0.0,
+            "fragile_hit_pct": 26.666666666666668,
+            "plan_ms": 1.8149733310565352
+          }
+        }
+      }
+    },
+    "2": {
+      "bab_train_s": 12.45997670001816,
+      "rel_fit_acc": 0.9750000238418579,
+      "scenarios": {
+        "P1_Nominal_3Step": {
+          "HKWM-Reactive": {
+            "sr_pct": 93.33333333333333,
+            "ep1_sr_pct": 100.0,
+            "bump_pct": 20.0,
+            "fragile_hit_pct": 0.0,
+            "plan_ms": 0.0
+          },
+          "HKWM-Rehearsal (Abs f_theta)": {
+            "sr_pct": 100.0,
+            "ep1_sr_pct": 100.0,
+            "bump_pct": 0.0,
+            "fragile_hit_pct": 0.0,
+            "plan_ms": 36.39798001386225
+          },
+          "HKWM-Rehearsal (Rel f_theta)": {
+            "sr_pct": 100.0,
+            "ep1_sr_pct": 100.0,
+            "bump_pct": 0.0,
+            "fragile_hit_pct": 0.0,
+            "plan_ms": 31.216173347396154
+          },
+          "HKWM-Geometric-Twin": {
+            "sr_pct": 100.0,
+            "ep1_sr_pct": 100.0,
+            "bump_pct": 0.0,
+            "fragile_hit_pct": 0.0,
+            "plan_ms": 0.6972933343301216
+          }
+        },
+        "P2_Compound_OOD_Shift": {
+          "HKWM-Reactive": {
+            "sr_pct": 6.666666666666667,
+            "ep1_sr_pct": 0.0,
+            "bump_pct": 100.0,
+            "fragile_hit_pct": 0.0,
+            "plan_ms": 0.0
+          },
+          "HKWM-Rehearsal (Abs f_theta)": {
+            "sr_pct": 6.666666666666667,
+            "ep1_sr_pct": 0.0,
+            "bump_pct": 100.0,
+            "fragile_hit_pct": 0.0,
+            "plan_ms": 31.73350002616644
+          },
+          "HKWM-Rehearsal (Rel f_theta)": {
+            "sr_pct": 0.0,
+            "ep1_sr_pct": 0.0,
+            "bump_pct": 100.0,
+            "fragile_hit_pct": 0.0,
+            "plan_ms": 32.097933324985206
+          },
+          "HKWM-Geometric-Twin": {
+            "sr_pct": 100.0,
+            "ep1_sr_pct": 100.0,
+            "bump_pct": 0.0,
+            "fragile_hit_pct": 0.0,
+            "plan_ms": 0.6919466657564044
+          }
+        },
+        "P3_Novel_Fragile_Obstacle": {
+          "HKWM-Reactive": {
+            "sr_pct": 0.0,
+            "ep1_sr_pct": 0.0,
+            "bump_pct": 26.666666666666668,
+            "fragile_hit_pct": 100.0,
+            "plan_ms": 0.0
+          },
+          "HKWM-Rehearsal (Abs f_theta)": {
+            "sr_pct": 86.66666666666667,
+            "ep1_sr_pct": 100.0,
+            "bump_pct": 0.0,
+            "fragile_hit_pct": 13.333333333333334,
+            "plan_ms": 87.13079999045779
+          },
+          "HKWM-Rehearsal (Rel f_theta)": {
+            "sr_pct": 86.66666666666667,
+            "ep1_sr_pct": 100.0,
+            "bump_pct": 0.0,
+            "fragile_hit_pct": 13.333333333333334,
+            "plan_ms": 99.31264666374773
+          },
+          "HKWM-Geometric-Twin": {
+            "sr_pct": 93.33333333333333,
+            "ep1_sr_pct": 100.0,
+            "bump_pct": 0.0,
+            "fragile_hit_pct": 6.666666666666667,
+            "plan_ms": 2.0366800017654896
+          }
+        }
+      }
+    },
+    "3": {
+      "bab_train_s": 12.31456630001776,
+      "rel_fit_acc": 0.9624999761581421,
+      "scenarios": {
+        "P1_Nominal_3Step": {
+          "HKWM-Reactive": {
+            "sr_pct": 86.66666666666667,
+            "ep1_sr_pct": 100.0,
+            "bump_pct": 13.333333333333334,
+            "fragile_hit_pct": 0.0,
+            "plan_ms": 0.0
+          },
+          "HKWM-Rehearsal (Abs f_theta)": {
+            "sr_pct": 100.0,
+            "ep1_sr_pct": 100.0,
+            "bump_pct": 0.0,
+            "fragile_hit_pct": 0.0,
+            "plan_ms": 30.883360002189875
+          },
+          "HKWM-Rehearsal (Rel f_theta)": {
+            "sr_pct": 100.0,
+            "ep1_sr_pct": 100.0,
+            "bump_pct": 0.0,
+            "fragile_hit_pct": 0.0,
+            "plan_ms": 32.77913335865984
+          },
+          "HKWM-Geometric-Twin": {
+            "sr_pct": 100.0,
+            "ep1_sr_pct": 100.0,
+            "bump_pct": 0.0,
+            "fragile_hit_pct": 0.0,
+            "plan_ms": 0.6274999973053733
+          }
+        },
+        "P2_Compound_OOD_Shift": {
+          "HKWM-Reactive": {
+            "sr_pct": 6.666666666666667,
+            "ep1_sr_pct": 0.0,
+            "bump_pct": 100.0,
+            "fragile_hit_pct": 0.0,
+            "plan_ms": 0.0
+          },
+          "HKWM-Rehearsal (Abs f_theta)": {
+            "sr_pct": 6.666666666666667,
+            "ep1_sr_pct": 0.0,
+            "bump_pct": 100.0,
+            "fragile_hit_pct": 0.0,
+            "plan_ms": 32.83982001400242
+          },
+          "HKWM-Rehearsal (Rel f_theta)": {
+            "sr_pct": 0.0,
+            "ep1_sr_pct": 0.0,
+            "bump_pct": 100.0,
+            "fragile_hit_pct": 0.0,
+            "plan_ms": 39.382833358831704
+          },
+          "HKWM-Geometric-Twin": {
+            "sr_pct": 93.33333333333333,
+            "ep1_sr_pct": 100.0,
+            "bump_pct": 0.0,
+            "fragile_hit_pct": 0.0,
+            "plan_ms": 1.3012266640240948
+          }
+        },
+        "P3_Novel_Fragile_Obstacle": {
+          "HKWM-Reactive": {
+            "sr_pct": 0.0,
+            "ep1_sr_pct": 0.0,
+            "bump_pct": 6.666666666666667,
+            "fragile_hit_pct": 100.0,
+            "plan_ms": 0.0
+          },
+          "HKWM-Rehearsal (Abs f_theta)": {
+            "sr_pct": 80.0,
+            "ep1_sr_pct": 100.0,
+            "bump_pct": 0.0,
+            "fragile_hit_pct": 20.0,
+            "plan_ms": 93.17839335029323
+          },
+          "HKWM-Rehearsal (Rel f_theta)": {
+            "sr_pct": 80.0,
+            "ep1_sr_pct": 100.0,
+            "bump_pct": 0.0,
+            "fragile_hit_pct": 20.0,
+            "plan_ms": 94.9651600016902
+          },
+          "HKWM-Geometric-Twin": {
+            "sr_pct": 66.66666666666666,
+            "ep1_sr_pct": 100.0,
+            "bump_pct": 0.0,
+            "fragile_hit_pct": 33.33333333333333,
+            "plan_ms": 2.2267866724481187
+          }
+        }
+      }
+    },
+    "4": {
+      "bab_train_s": 11.488746699993499,
+      "rel_fit_acc": 0.949999988079071,
+      "scenarios": {
+        "P1_Nominal_3Step": {
+          "HKWM-Reactive": {
+            "sr_pct": 93.33333333333333,
+            "ep1_sr_pct": 100.0,
+            "bump_pct": 26.666666666666668,
+            "fragile_hit_pct": 0.0,
+            "plan_ms": 0.0
+          },
+          "HKWM-Rehearsal (Abs f_theta)": {
+            "sr_pct": 100.0,
+            "ep1_sr_pct": 100.0,
+            "bump_pct": 0.0,
+            "fragile_hit_pct": 0.0,
+            "plan_ms": 32.348619999053575
+          },
+          "HKWM-Rehearsal (Rel f_theta)": {
+            "sr_pct": 66.66666666666666,
+            "ep1_sr_pct": 0.0,
+            "bump_pct": 46.666666666666664,
+            "fragile_hit_pct": 0.0,
+            "plan_ms": 38.95099999693533
+          },
+          "HKWM-Geometric-Twin": {
+            "sr_pct": 100.0,
+            "ep1_sr_pct": 100.0,
+            "bump_pct": 0.0,
+            "fragile_hit_pct": 0.0,
+            "plan_ms": 0.7724466733634472
+          }
+        },
+        "P2_Compound_OOD_Shift": {
+          "HKWM-Reactive": {
+            "sr_pct": 13.333333333333334,
+            "ep1_sr_pct": 0.0,
+            "bump_pct": 93.33333333333333,
+            "fragile_hit_pct": 0.0,
+            "plan_ms": 0.0
+          },
+          "HKWM-Rehearsal (Abs f_theta)": {
+            "sr_pct": 6.666666666666667,
+            "ep1_sr_pct": 0.0,
+            "bump_pct": 100.0,
+            "fragile_hit_pct": 0.0,
+            "plan_ms": 35.0053466623649
+          },
+          "HKWM-Rehearsal (Rel f_theta)": {
+            "sr_pct": 13.333333333333334,
+            "ep1_sr_pct": 0.0,
+            "bump_pct": 93.33333333333333,
+            "fragile_hit_pct": 0.0,
+            "plan_ms": 33.12249332666397
+          },
+          "HKWM-Geometric-Twin": {
+            "sr_pct": 100.0,
+            "ep1_sr_pct": 100.0,
+            "bump_pct": 0.0,
+            "fragile_hit_pct": 0.0,
+            "plan_ms": 0.7761066701884071
+          }
+        },
+        "P3_Novel_Fragile_Obstacle": {
+          "HKWM-Reactive": {
+            "sr_pct": 0.0,
+            "ep1_sr_pct": 0.0,
+            "bump_pct": 0.0,
+            "fragile_hit_pct": 100.0,
+            "plan_ms": 0.0
+          },
+          "HKWM-Rehearsal (Abs f_theta)": {
+            "sr_pct": 0.0,
+            "ep1_sr_pct": 0.0,
+            "bump_pct": 0.0,
+            "fragile_hit_pct": 100.0,
+            "plan_ms": 99.97075332794338
+          },
+          "HKWM-Rehearsal (Rel f_theta)": {
+            "sr_pct": 0.0,
+            "ep1_sr_pct": 0.0,
+            "bump_pct": 0.0,
+            "fragile_hit_pct": 100.0,
+            "plan_ms": 106.71588667513181
+          },
+          "HKWM-Geometric-Twin": {
+            "sr_pct": 66.66666666666666,
+            "ep1_sr_pct": 100.0,
+            "bump_pct": 0.0,
+            "fragile_hit_pct": 33.33333333333333,
+            "plan_ms": 1.1051733357210953
+          }
+        }
+      }
+    }
+  }
+}
