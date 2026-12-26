@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/917c69c8-acaf-4250-aff0-97f907f7aa08
+
 # `hkwm-mujoco` — Helen Keller World Model (MuJoCo 4.1.0 Benchmark Suite)
 
 [![MuJoCo](https://img.shields.io/badge/MuJoCo-4.1.0-00897B.svg)](https://mujoco.org/)
